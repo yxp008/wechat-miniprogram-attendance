@@ -1,0 +1,78 @@
+<view class="page">
+  <view class="header">
+    <view class="header-row">
+      <text class="date">{{dateText}}</text>
+      <text class="weekday">{{weekdayText}}</text>
+    </view>
+    <view class="clock">{{timeText}}</view>
+    <view class="slogan">每一天的努力，都值得被记录</view>
+  </view>
+
+  <view wx:if="{{!bound}}" class="card bind-card">
+    <view class="card-head">
+      <text class="card-title">员工绑定</text>
+    </view>
+    <text class="bind-tip">请输入管理员录入的工号和姓名</text>
+    <input class="field" placeholder="工号" data-field="employeeNo" value="{{employeeNo}}" bindinput="onInput" />
+    <input class="field" placeholder="姓名" data-field="name" value="{{name}}" bindinput="onInput" />
+    <view class="primary" bindtap="bindEmployee">绑定</view>
+  </view>
+
+  <block wx:else>
+    <view class="employee-bar">{{employeeText}}</view>
+
+    <view wx:if="{{showMap}}" class="card map-card">
+      <view class="card-head">
+        <text class="card-title">打卡地图</text>
+        <text class="map-status">{{locationStatus}}</text>
+      </view>
+      <map
+        id="attendanceMap"
+        class="attendance-map"
+        latitude="{{mapLatitude}}"
+        longitude="{{mapLongitude}}"
+        scale="{{mapScale}}"
+        markers="{{mapMarkers}}"
+        circles="{{mapCircles}}"
+        enable-zoom="{{true}}"
+        enable-scroll="{{true}}"
+      ></map>
+      <view class="map-legend">
+        <text class="legend-item"><text class="legend-dot legend-punch"></text>打卡点</text>
+        <text class="legend-item"><text class="legend-dot legend-current"></text>当前位置</text>
+        <text class="legend-item"><text class="legend-ring"></text>有效范围</text>
+      </view>
+      <view class="map-tip">{{locationText}}</view>
+    </view>
+
+    <view class="card">
+      <view class="card-head">
+        <text class="card-title">今日考勤</text>
+        <text class="badge {{done ? 'badge-done' : ''}}">{{badgeText}}</text>
+      </view>
+
+      <view class="punch-list">
+        <view class="punch-row" wx:for="{{punches}}" wx:key="key">
+          <view class="punch-info">
+            <view class="punch-label"><view class="dot {{item.filled ? 'dot-filled' : ''}}"></view>{{item.label}}</view>
+            <view class="punch-time {{item.filled ? 'is-filled' : ''}}">{{item.time}}</view>
+            <view class="punch-window">状态窗口 {{item.windowText}}</view>
+          </view>
+          <view class="punch-side">
+            <text class="punch-status {{item.statusClass}}">{{item.statusText}}</text>
+            <text class="punch-reason" wx:if="{{item.disabledReason}}">{{item.disabledReason}}</text>
+            <view class="punch-action {{busy || !item.allowed ? 'is-disabled' : ''}}" data-key="{{item.key}}" bindtap="handleClock">
+              {{item.actionText}}
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view class="duration">{{durationText}}</view>
+      <view class="rule">可打卡时段 {{timeRuleText}}</view>
+      <view class="rule">{{activeRuleText}}</view>
+    </view>
+
+    <view class="tip">需先完成上班卡才能打下班卡，时段外和范围外不可打卡</view>
+  </block>
+</view>

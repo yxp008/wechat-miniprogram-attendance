@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="card">
+    <view class="card-title">添加员工</view>
+    <input class="field" placeholder="工号" data-field="employeeNo" value="{{employeeNo}}" bindinput="onInput" />
+    <input class="field" placeholder="姓名" data-field="name" value="{{name}}" bindinput="onInput" />
+    <input class="field" placeholder="部门（选填）" data-field="department" value="{{department}}" bindinput="onInput" />
+    <view class="primary" bindtap="addEmployee">添加员工</view>
+  </view>
+
+  <view class="section-title">员工列表</view>
+
+  <view wx:if="{{employees.length > 0}}" class="list">
+    <view class="employee" wx:for="{{employees}}" wx:key="_id">
+      <view class="employee-info">
+        <text class="employee-name">{{item.name}} · {{item.employeeNo}}</text>
+        <text class="employee-sub">{{item.department || '未填部门'}} · {{item.openid ? '已绑定' : '未绑定'}}</text>
+      </view>
+      <text class="remove" data-id="{{item._id}}" data-name="{{item.name}}" bindtap="removeEmployee">删除</text>
+    </view>
+  </view>
+
+  <view wx:else class="empty">暂无员工，请先添加</view>
+</view>

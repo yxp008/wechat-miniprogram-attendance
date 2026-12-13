@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="card">
+    <view class="card-title">可打卡时段</view>
+    <view class="period" wx:for="{{ranges}}" wx:key="key">
+      <text class="period-label">{{item.label}}</text>
+      <input class="time-input" data-index="{{index}}" data-field="start" value="{{item.start}}" bindinput="onRangeInput" />
+      <text class="dash">至</text>
+      <input class="time-input" data-index="{{index}}" data-field="end" value="{{item.end}}" bindinput="onRangeInput" />
+    </view>
+    <text class="hint">上午时段只能进行上午打卡，下午时段只能进行下午打卡；下班卡需先完成对应的上班卡。</text>
+  </view>
+
+  <view class="card">
+    <view class="card-title">状态判定时间窗</view>
+    <view class="period" wx:for="{{periods}}" wx:key="key">
+      <text class="period-label">{{item.label}}</text>
+      <input class="time-input" data-index="{{index}}" data-field="start" value="{{item.start}}" bindinput="onPeriodInput" />
+      <text class="dash">至</text>
+      <input class="time-input" data-index="{{index}}" data-field="end" value="{{item.end}}" bindinput="onPeriodInput" />
+    </view>
+    <text class="hint">用于判定正常、迟到、提前、早退、加班，不限制是否可打卡。</text>
+  </view>
+
+  <view class="card">
+    <view class="card-title">打卡地点</view>
+    <text class="location-text">{{locationText}}</text>
+    <text class="hint">地点名称来自地图选点结果，不能手动填写。</text>
+    <view class="secondary" data-role="choose-map" bindtap="chooseLocation">地图选择地点</view>
+    <view class="secondary" data-role="use-current" bindtap="useCurrentLocation">使用当前位置</view>
+    <text class="field-label">有效打卡半径（米）</text>
+    <input class="field" type="number" placeholder="例如 200" value="{{radius}}" bindinput="onRadiusInput" />
+    <text class="hint">员工需在该地点周边此范围内才能打卡。</text>
+  </view>
+
+  <view class="primary" bindtap="save">保存规则</view>
+</view>

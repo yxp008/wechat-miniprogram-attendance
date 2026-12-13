@@ -1,0 +1,96 @@
+.page {
+  min-height: 100vh;
+  padding: 32rpx;
+  background: #f6f8fb;
+}
+
+.card {
+  padding: 32rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 12rpx 40rpx rgba(31, 39, 51, 0.05);
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1f2733;
+}
+
+.field {
+  height: 84rpx;
+  margin-top: 20rpx;
+  padding: 0 24rpx;
+  border-radius: 18rpx;
+  background: #f6f8fb;
+  font-size: 28rpx;
+}
+
+.primary {
+  height: 84rpx;
+  margin-top: 28rpx;
+  border-radius: 20rpx;
+  background: #3b74f5;
+  color: #ffffff;
+  text-align: center;
+  line-height: 84rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.section-title {
+  margin: 36rpx 8rpx 20rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #4a5566;
+}
+
+.list {
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 24rpx;
+  box-shadow: 0 12rpx 40rpx rgba(31, 39, 51, 0.05);
+}
+
+.employee {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx;
+  border-bottom: 2rpx solid #f2f4f7;
+}
+
+.employee:last-child {
+  border-bottom: none;
+}
+
+.employee-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-name {
+  font-size: 28rpx;
+  color: #1f2733;
+}
+
+.employee-sub {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8b94a3;
+}
+
+.remove {
+  padding: 10rpx 20rpx;
+  border-radius: 16rpx;
+  background: #fff0f0;
+  color: #e05a5a;
+  font-size: 22rpx;
+}
+
+.empty {
+  padding: 80rpx 0;
+  text-align: center;
+  font-size: 24rpx;
+  color: #a0a8b6;
+}

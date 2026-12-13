@@ -1,0 +1,302 @@
+.page {
+  min-height: 100vh;
+  padding: 40rpx 32rpx 56rpx;
+  background: #f6f8fb;
+}
+
+.header {
+  padding: 20rpx 8rpx 44rpx;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+}
+
+.date {
+  font-size: 28rpx;
+  color: #6b7484;
+}
+
+.weekday {
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: #a0a8b6;
+}
+
+.clock {
+  margin-top: 14rpx;
+  font-size: 92rpx;
+  line-height: 1.2;
+  font-weight: 300;
+  letter-spacing: 2rpx;
+  color: #1f2733;
+}
+
+.slogan {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #a0a8b6;
+}
+
+.card {
+  padding: 36rpx;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 12rpx 40rpx rgba(31, 39, 51, 0.05);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.bind-card {
+  padding-top: 40rpx;
+}
+
+.bind-tip {
+  margin-top: 24rpx;
+  font-size: 24rpx;
+  color: #8b94a3;
+}
+
+.field {
+  height: 88rpx;
+  margin-top: 24rpx;
+  padding: 0 28rpx;
+  border-radius: 20rpx;
+  background: #f6f8fb;
+  font-size: 28rpx;
+  color: #1f2733;
+}
+
+.primary {
+  height: 88rpx;
+  margin-top: 36rpx;
+  border-radius: 24rpx;
+  background: #3b74f5;
+  color: #ffffff;
+  text-align: center;
+  line-height: 88rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.employee-bar {
+  margin: 0 8rpx 20rpx;
+  font-size: 24rpx;
+  color: #6b7484;
+}
+
+.map-card {
+  margin-bottom: 24rpx;
+}
+
+.map-status {
+  padding: 6rpx 14rpx;
+  border-radius: 18rpx;
+  background: #eaf8f1;
+  color: #28a06a;
+  font-size: 22rpx;
+}
+
+.attendance-map {
+  width: 100%;
+  height: 460rpx;
+  margin-top: 20rpx;
+  border-radius: 20rpx;
+  overflow: hidden;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 18rpx;
+  font-size: 22rpx;
+  color: #6b7484;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-right: 24rpx;
+}
+
+.legend-dot {
+  width: 16rpx;
+  height: 16rpx;
+  margin-right: 8rpx;
+  border-radius: 50%;
+}
+
+.legend-punch {
+  background: #3b74f5;
+}
+
+.legend-current {
+  background: #28a06a;
+}
+
+.legend-ring {
+  width: 18rpx;
+  height: 18rpx;
+  margin-right: 8rpx;
+  border: 3rpx solid #3b74f5;
+  border-radius: 50%;
+  background: #eef3ff;
+}
+
+.map-tip {
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  color: #8b94a3;
+}
+
+.badge {
+  padding: 8rpx 18rpx;
+  border-radius: 24rpx;
+  background: #eef3ff;
+  color: #3b74f5;
+  font-size: 22rpx;
+}
+
+.badge-done {
+  background: #eaf8f1;
+  color: #28a06a;
+}
+
+.punch-list {
+  margin-top: 20rpx;
+}
+
+.punch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 0;
+  border-bottom: 2rpx solid #f2f4f7;
+}
+
+.punch-row:last-child {
+  border-bottom: none;
+}
+
+.punch-info {
+  flex: 1;
+}
+
+.punch-label {
+  display: flex;
+  align-items: center;
+  font-size: 26rpx;
+  color: #6b7484;
+}
+
+.dot {
+  width: 12rpx;
+  height: 12rpx;
+  margin-right: 12rpx;
+  border-radius: 50%;
+  background: #d8dee8;
+}
+
+.dot-filled {
+  background: #3b74f5;
+}
+
+.punch-time {
+  margin-top: 8rpx;
+  font-size: 40rpx;
+  font-weight: 500;
+  color: #c4cbd6;
+}
+
+.punch-time.is-filled {
+  color: #1f2733;
+}
+
+.punch-window {
+  margin-top: 6rpx;
+  font-size: 20rpx;
+  color: #a0a8b6;
+}
+
+.punch-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.punch-status {
+  padding: 6rpx 14rpx;
+  border-radius: 18rpx;
+  background: #eef3ff;
+  color: #3b74f5;
+  font-size: 22rpx;
+}
+
+.punch-status.is-warn {
+  background: #fff2e8;
+  color: #e07b39;
+}
+
+.punch-status.is-info {
+  background: #eaf8f1;
+  color: #28a06a;
+}
+
+.punch-action {
+  width: 112rpx;
+  height: 60rpx;
+  margin-top: 16rpx;
+  border-radius: 18rpx;
+  background: #3b74f5;
+  color: #ffffff;
+  text-align: center;
+  line-height: 60rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.punch-action.is-busy,
+.punch-action.is-disabled {
+  background: #cbd3df;
+}
+
+.punch-reason {
+  display: block;
+  max-width: 240rpx;
+  margin-top: 10rpx;
+  font-size: 20rpx;
+  line-height: 1.4;
+  color: #a0a8b6;
+  text-align: right;
+}
+
+.duration {
+  margin-top: 24rpx;
+  padding-top: 24rpx;
+  border-top: 2rpx solid #f2f4f7;
+  font-size: 24rpx;
+  color: #8b94a3;
+}
+
+.rule {
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  color: #a0a8b6;
+}
+
+.tip {
+  margin-top: 32rpx;
+  text-align: center;
+  font-size: 22rpx;
+  color: #b1b8c4;
+}

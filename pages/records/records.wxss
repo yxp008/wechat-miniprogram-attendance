@@ -1,0 +1,146 @@
+.page {
+  min-height: 100vh;
+  padding: 32rpx 32rpx 56rpx;
+  background: #f6f8fb;
+}
+
+.employee-bar {
+  margin: 0 8rpx 20rpx;
+  font-size: 24rpx;
+  color: #6b7484;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  padding: 36rpx 0;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 12rpx 40rpx rgba(31, 39, 51, 0.05);
+}
+
+.summary-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-sep {
+  width: 2rpx;
+  height: 64rpx;
+  background: #eef0f4;
+}
+
+.summary-num {
+  font-size: 52rpx;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #3b74f5;
+}
+
+.summary-label {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #8b94a3;
+}
+
+.section-title {
+  margin: 40rpx 8rpx 20rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #4a5566;
+}
+
+.list {
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 28rpx;
+  box-shadow: 0 12rpx 40rpx rgba(31, 39, 51, 0.05);
+}
+
+.record {
+  display: flex;
+  align-items: center;
+  padding: 30rpx 28rpx;
+  border-bottom: 2rpx solid #f2f4f7;
+}
+
+.record:last-child {
+  border-bottom: none;
+}
+
+.record-date {
+  width: 190rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.date-main {
+  font-size: 26rpx;
+  color: #1f2733;
+}
+
+.date-sub {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #a0a8b6;
+}
+
+.record-times {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10rpx;
+}
+
+.record-time {
+  display: flex;
+  align-items: center;
+  font-size: 24rpx;
+  color: #4a5566;
+}
+
+.period {
+  width: 52rpx;
+  margin-right: 8rpx;
+  font-size: 22rpx;
+  color: #8b94a3;
+}
+
+.record-duration {
+  width: 120rpx;
+  text-align: right;
+  font-size: 22rpx;
+  color: #8b94a3;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100rpx 0;
+}
+
+.empty-icon {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: #eef3ff;
+  color: #3b74f5;
+  text-align: center;
+  line-height: 120rpx;
+  font-size: 56rpx;
+}
+
+.empty-title {
+  margin-top: 32rpx;
+  font-size: 30rpx;
+  color: #4a5566;
+}
+
+.empty-sub {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #a0a8b6;
+}

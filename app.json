@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/records/records",
+    "pages/admin/admin",
+    "pages/admin/employees/employees",
+    "pages/admin/rules/rules"
+  ],
+  "window": {
+    "navigationBarTitleText": "考勤打卡",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f8fb"
+  },
+  "tabBar": {
+    "color": "#9aa3b2",
+    "selectedColor": "#3b74f5",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "打卡"
+      },
+      {
+        "pagePath": "pages/records/records",
+        "text": "记录"
+      },
+      {
+        "pagePath": "pages/admin/admin",
+        "text": "管理"
+      }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于校验考勤打卡位置"
+    }
+  },
+  "requiredPrivateInfos": ["getLocation", "chooseLocation"]
+}

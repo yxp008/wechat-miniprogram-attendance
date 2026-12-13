@@ -1,0 +1,60 @@
+<view class="page">
+  <view wx:if="{{!isAdmin}}" class="gate">
+    <text class="gate-title">管理员权限</text>
+    <text class="gate-desc">当前 openid：{{openid || '获取中...'}}</text>
+    <text class="gate-tip">首次使用可把自己设为管理员；设置后其他人不能再初始化。</text>
+    <view class="primary" bindtap="initAdmin">初始化为管理员</view>
+  </view>
+
+  <block wx:else>
+    <view class="nav">
+      <view class="nav-item" bindtap="goEmployees">
+        <text class="nav-title">员工管理</text>
+        <text class="nav-sub">录入员工，查看绑定状态</text>
+      </view>
+      <view class="nav-item" bindtap="goRules">
+        <text class="nav-title">规则设置</text>
+        <text class="nav-sub">时间窗口与打卡地点</text>
+      </view>
+    </view>
+
+    <view class="summary">
+      <view class="summary-item">
+        <text class="summary-num">{{totalRecords}}</text>
+        <text class="summary-label">累计记录</text>
+      </view>
+      <view class="summary-sep"></view>
+      <view class="summary-item">
+        <text class="summary-num">{{todayRecords}}</text>
+        <text class="summary-label">今日打卡</text>
+      </view>
+      <view class="summary-sep"></view>
+      <view class="summary-item">
+        <text class="summary-num">{{userCount}}</text>
+        <text class="summary-label">打卡人数</text>
+      </view>
+    </view>
+
+    <view class="section-title">全员考勤</view>
+
+    <view wx:if="{{records.length > 0}}" class="list">
+      <view class="record" wx:for="{{records}}" wx:key="_id">
+        <view class="record-date">
+          <text class="date-main">{{item.date}}</text>
+          <text class="date-sub">{{item.weekday}} · {{item.user}}</text>
+        </view>
+        <view class="record-times">
+          <view class="record-time"><text class="period">上午</text>{{item.morningText}}</view>
+          <view class="record-time"><text class="period">下午</text>{{item.afternoonText}}</view>
+        </view>
+        <view class="record-duration">{{item.durationText}}</view>
+      </view>
+    </view>
+
+    <view wx:else class="empty">
+      <view class="empty-icon">◷</view>
+      <text class="empty-title">暂无考勤记录</text>
+      <text class="empty-sub">成员打卡后会显示在这里</text>
+    </view>
+  </block>
+</view>
